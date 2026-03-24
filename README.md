@@ -70,3 +70,5 @@ Screenshots of the script execution for each scenario are included in the `scree
 ---
 
 **Author:** [Jean Luc Ishimwe]
+
+## testing PR (making a PR to test the workflow)
